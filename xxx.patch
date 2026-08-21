@@ -1,0 +1,10 @@
+diff --git a/.github/workflows/main.yml b/.github/workflows/main.yml
+index 4ee761d..b07b972 100644
+--- a/.github/workflows/main.yml
++++ b/.github/workflows/main.yml
+@@ -37,3 +37,5 @@ jobs:
+         git push
+       env:
+         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
++
++1
